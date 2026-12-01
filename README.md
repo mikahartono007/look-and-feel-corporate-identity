@@ -6,6 +6,11 @@ De instructie vind je in: [WIKI](https://github.com/fdnd-task/look-and-feel-corp
 
 ***
 
+- Wcag audit opnieuw gedaan
+<img width="1470" height="521" alt="Scherm­afbeelding 2026-12-01 om 18 03 05" src="https://github.com/user-attachments/assets/e78ab43a-dcc9-4e2f-b5e2-d64259c81112" />
+<img width="484" height="270" alt="Scherm­afbeelding 2026-12-01 om 18 04 35" src="https://github.com/user-attachments/assets/db3ec945-35cb-4c50-b3b7-1cd1e4695f50" />
+
+***
 # Structure
 
 Hieronder is de homepage van de website te zien in dark mode. Er is gekozen voor een warme donkerbruine achtergrond gecombineerd met crèmekleurige tinten, wat zorgt voor een sfeervol ontwerp en prettig leescomfort.
